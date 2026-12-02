@@ -134,6 +134,7 @@ Gained practical experience in:
 - [x] Student table creation
 - [x] Course table creation
 - [x] Constraint testing
+- [x] Library database assignment
 
 ---
 
