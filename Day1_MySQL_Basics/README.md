@@ -138,5 +138,7 @@ Gained practical experience in:
 ---
 
 **Course:** Master of Computer Applications (MCA)
+
 **Academic Year:** 2026–2027
+
 **Session:** Day 01 – MySQL Basics and Constraints
