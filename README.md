@@ -39,7 +39,13 @@ MCA-MySQL-Practical-2026-27/
 │   ├── 03_student_table.sql
 │   ├── 04_course_table.sql
 │   ├── 05_constraint_testing.sql
-│   └── Session1_MySQL_26PMC120.sql
+│   ├── Session1_MySQL_26PMC120.sql
+│   │
+│   └── Day1_Follow_up/
+│       ├── Alter_Table.sql
+│       ├── Modifying_data.sql
+│       ├── Populating_Database.sql
+│       └── Querying_data.sql
 │
 ├── Day02_DML_Commands/
 │
@@ -55,6 +61,25 @@ MCA-MySQL-Practical-2026-27/
 All practical exercises are maintained as individual `.sql` files with meaningful filenames and SQL comments.
 
 Each session includes the SQL statements executed during practice, making it easier to review concepts, understand database operations, and track learning progress.
+
+### Day 01 – Completed Exercises
+
+**MySQL Basics and Constraints**
+- Database creation and selection.
+- Table creation using appropriate data types.
+- Implementation and testing of database constraints.
+- Insertion of department, student and course records.
+
+**Day 01 Follow-up**
+- Populating database tables with additional records.
+- Updating and deleting records.
+- Modifying table structures using ALTER TABLE.
+- Filtering records using WHERE conditions.
+- Pattern matching using LIKE.
+- Sorting using ORDER BY.
+- Aggregate functions such as COUNT() and AVG().
+- Grouping records using GROUP BY.
+- Retrieving related information using INNER JOIN.
 
 ## Tools & Technologies
 
