@@ -19,12 +19,12 @@ The session focuses on understanding MySQL and MySQL Workbench, creating databas
 
 ## Software Requirements
 
-| Software               | Purpose                                 |
-| ---------------------- | --------------------------------------- |
-| MySQL Community Server | Database management system              |
-| MySQL Workbench        | Graphical interface for executing SQL   |
-| Git                    | Version control                         |
-| GitHub                 | Online repository for practical records |
+| Software | Purpose |
+|---|---|
+| MySQL Community Server | Database management system |
+| MySQL Workbench | Graphical interface for executing SQL |
+| Git | Version control |
+| GitHub | Online repository for practical records |
 
 ## Topics Covered
 
@@ -39,30 +39,30 @@ The session focuses on understanding MySQL and MySQL Workbench, creating databas
 
 ### 2. MySQL Data Types
 
-| Data Type | Description                              |
-| --------- | ---------------------------------------- |
-| INT       | Stores integer values                    |
-| BIGINT    | Stores large integer values              |
-| DECIMAL   | Stores exact decimal values              |
-| FLOAT     | Stores approximate decimal values        |
-| CHAR      | Stores fixed-length character strings    |
-| VARCHAR   | Stores variable-length character strings |
-| DATE      | Stores date values                       |
-| DATETIME  | Stores date and time values              |
-| TIME      | Stores time values                       |
-| TEXT      | Stores long text                         |
+| Data Type | Description |
+|---|---|
+| INT | Stores integer values |
+| BIGINT | Stores large integer values |
+| DECIMAL | Stores exact decimal values |
+| FLOAT | Stores approximate decimal values |
+| CHAR | Stores fixed-length character strings |
+| VARCHAR | Stores variable-length character strings |
+| DATE | Stores date values |
+| DATETIME | Stores date and time values |
+| TIME | Stores time values |
+| TEXT | Stores long text |
 
 ### 3. Database Constraints
 
-| Constraint / Attribute | Purpose                                  |
-| ---------------------- | ---------------------------------------- |
-| PRIMARY KEY            | Uniquely identifies each record          |
-| AUTO_INCREMENT         | Generates IDs automatically              |
-| NOT NULL               | Prevents NULL values                     |
-| UNIQUE                 | Prevents duplicate values                |
-| DEFAULT                | Assigns a default value                  |
-| CHECK                  | Validates specified conditions           |
-| FOREIGN KEY            | Establishes relationships between tables |
+| Constraint / Attribute | Purpose |
+|---|---|
+| PRIMARY KEY | Uniquely identifies each record |
+| AUTO_INCREMENT | Generates IDs automatically |
+| NOT NULL | Prevents NULL values |
+| UNIQUE | Prevents duplicate values |
+| DEFAULT | Assigns a default value |
+| CHECK | Validates specified conditions |
+| FOREIGN KEY | Establishes relationships between tables |
 
 ### 4. Tables Created
 
@@ -83,19 +83,51 @@ Day1_MySQL_Basics/
 ├── 04_course_table.sql
 ├── 05_constraint_testing.sql
 ├── Session1_MySQL_26PMC120.sql
+│
+├── Day1_Follow_up/
+│   ├── Alter_Table.sql
+│   ├── Modifying_data.sql
+│   ├── Populating_Database.sql
+│   └── Querying_data.sql
+│
 └── README.md
 ```
 
 ## SQL Files Description
 
-| File Name                     | Description                                |
-| ----------------------------- | ------------------------------------------ |
-| `01_database_creation.sql`    | Creates and selects the college database   |
-| `02_department_table.sql`     | Creates the department table               |
-| `03_student_table.sql`        | Creates the student table with constraints |
-| `04_course_table.sql`         | Creates the course table                   |
-| `05_constraint_testing.sql`   | Tests different database constraints       |
+| File Name | Description |
+|---|---|
+| `01_database_creation.sql` | Creates and selects the college database |
+| `02_department_table.sql` | Creates the department table |
+| `03_student_table.sql` | Creates the student table with constraints |
+| `04_course_table.sql` | Creates the course table |
+| `05_constraint_testing.sql` | Tests different database constraints |
 | `Session1_MySQL_26PMC120.sql` | Contains Session 1 SQL practical exercises |
+
+## Day 1 – Follow-up Exercises
+
+The `Day1_Follow_up` folder contains additional SQL practical exercises covering data modification, table structure changes, and data retrieval.
+
+### Follow-up SQL Files
+
+| File Name | Description |
+|---|---|
+| `Populating_Database.sql` | Inserts additional department, student and course records |
+| `Modifying_data.sql` | Updates and deletes records using UPDATE and DELETE |
+| `Alter_Table.sql` | Adds, modifies and drops table columns using ALTER TABLE |
+| `Querying_data.sql` | Performs filtering, pattern matching, sorting, aggregation, grouping and joining |
+
+### Topics Covered in Follow-up
+
+- INSERT statements
+- UPDATE and DELETE statements
+- ALTER TABLE operations
+- WHERE conditions using AND and OR
+- LIKE pattern matching
+- ORDER BY sorting
+- Aggregate functions – COUNT() and AVG()
+- GROUP BY
+- INNER JOIN
 
 ## Practical Verification
 
@@ -124,6 +156,10 @@ Gained practical experience in:
 - Implementing database constraints.
 - Inserting records into tables.
 - Testing valid and invalid data.
+- Updating and deleting records.
+- Modifying table structures using ALTER TABLE.
+- Retrieving and filtering records.
+- Performing sorting, grouping and joining operations.
 - Inspecting database and table structures using MySQL Workbench.
 
 ## Practical Status
@@ -135,6 +171,10 @@ Gained practical experience in:
 - [x] Course table creation
 - [x] Constraint testing
 - [x] Library database assignment
+- [x] Follow-up data insertion
+- [x] UPDATE and DELETE operations
+- [x] ALTER TABLE operations
+- [x] Data querying and JOIN operations
 
 ---
 
